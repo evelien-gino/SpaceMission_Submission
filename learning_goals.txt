@@ -1,0 +1,3 @@
+learn about API
+Learn about Git and Github
+Work with Git
